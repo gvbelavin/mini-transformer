@@ -37,10 +37,10 @@ python -X utf8 mini_transformer/cli.py evaluate --prepared work/magicoder-prepar
 
 [Набор v1](../benchmarks/python-ru-v1.json) содержит 112 задач. Из исходных 132 исключено 20 с точным совпадением AST эталона с обучением. В итоговом наборе 88 задач с новыми константами знакомых семейств и 24 задачи из незнакомых семейств. Результат ограничен этими заданиями и поддерживаемым подмножеством Python. Одна жадная генерация получает до 128 новых токенов.
 
-Для сравнения скачайте `final-python-ru.pt` и `final-600-steps.pt` из [релиза](https://github.com/gvbelavin/mini-transformer/releases/tag/v0.1.0).
+Для сравнения двух обученных моделей укажите пути к экспортированным контрольным точкам:
 
 ```text
-python -X utf8 mini_transformer/benchmark_transfer.py score --suite benchmarks/python-ru-v1.json --checkpoint final-python-ru.pt final-600-steps.pt --out work/comparison.json
+python -X utf8 mini_transformer/benchmark_transfer.py score --suite benchmarks/python-ru-v1.json --checkpoint work/model-a.pt work/model-b.pt --out work/comparison.json
 ```
 
 Мы ограничили заключительный эксперимент 600 обновлениями. Для успеха требовался прирост минимум на 5 решённых задач и хотя бы одно решение из незнакомого семейства. По окончании эксперимента опубликована выбранная по валидации контрольная точка. Внешний результат HumanEval-ru ещё предстоит измерить. Команда `evaluate` поддерживает HumanEval-ru через локальный образ Docker с отключённой сетью и без подключённых папок.

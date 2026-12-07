@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python -X utf8 mini_transformer/cli.py generate --checkpoint examples/demo.pt --prompt "Удвой число."
 ```
 
-Демо воспроизводит один из 16 учебных примеров и возвращает функцию с `return x * 2`. Веса полноценной модели доступны в [релизе](https://github.com/gvbelavin/mini-transformer/releases/tag/v0.1.0). Для проверки математики и токенизации на CPU запустите `python -X utf8 mini_transformer/checks.py --cpu`.
+Демо воспроизводит один из 16 учебных примеров и возвращает функцию с `return x * 2`. Для проверки математики и токенизации на CPU запустите `python -X utf8 mini_transformer/checks.py --cpu`.
 
 ## Результаты
 
