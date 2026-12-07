@@ -1,0 +1,4 @@
+* text=auto eol=lf
+benchmarks/python-ru-v1.json -text whitespace=cr-at-eol
+*.py text eol=lf
+*.pt binary

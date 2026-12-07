@@ -1,0 +1,562 @@
+{
+  "device": "NVIDIA GeForce RTX 4060",
+  "training_pairs": 10276,
+  "steps_per_model": 2000,
+  "training_input_tokens_per_model": 3498740,
+  "protocol": "Same seed, data order and non-padding input token count. Both models start from random weights and are compared after the same update count. One greedy generation per functional task, graded by the same bounded Python interpreter.",
+  "runs": {
+    "small": {
+      "parameters": 5918720,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 256,
+        "layers": 6,
+        "heads": 4
+      },
+      "training_elapsed_seconds": 249.51499999995576,
+      "training_probe": {
+        "tokens_per_second": 64278.5,
+        "peak_mib": 354.0,
+        "batch_size": 2,
+        "accumulation": 8
+      },
+      "last_validation": {
+        "step": 2000,
+        "train_loss": 1.9568105370107323,
+        "valid_loss": 0.15947692542063258,
+        "elapsed": 249.71899999998277,
+        "checks_without_improvement": 0,
+        "tokens_seen": 3498740,
+        "valid_passes": 31,
+        "valid_total": 54
+      },
+      "test": {
+        "groups": {
+          "all": {
+            "tasks": 132,
+            "valid_python": 106,
+            "passed": 33
+          },
+          "held_out_constant": {
+            "tasks": 44,
+            "valid_python": 42,
+            "passed": 32
+          },
+          "larger_constant": {
+            "tasks": 44,
+            "valid_python": 40,
+            "passed": 0
+          },
+          "new_wording": {
+            "tasks": 20,
+            "valid_python": 11,
+            "passed": 1
+          },
+          "unseen_family": {
+            "tasks": 24,
+            "valid_python": 13,
+            "passed": 0
+          }
+        },
+        "examples": [
+          {
+            "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+            "signature": "is_multiple(n)",
+            "code": "def is_multiple(n):\n    return n % 35 == 0\n",
+            "tests_passed": 149,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+            "signature": "add_constant(n)",
+            "code": "def add_constant(n):\n    return n + 39\n",
+            "tests_passed": 165,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 33\n",
+            "tests_passed": 141,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 38\n",
+            "tests_passed": 161,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Найди остаток от деления числа на 37. Верни только функцию.",
+            "signature": "integer_remainder(n)",
+            "code": "def integer_remainder(n):\n    return n % 37\n",
+            "tests_passed": 157,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Выполни целочисленное деление на 36. Верни только функцию.",
+            "signature": "integer_quotient(n)",
+            "code": "def integer_quotient(n):\n    return n // 36\n",
+            "tests_passed": 153,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Раздели входное число на 41 нацело с округлением вниз. Напиши её. Верни только функцию.",
+            "signature": "integer_quotient(n)",
+            "code": "def integer_quotient(n):\n    return n // 41\n",
+            "tests_passed": 173,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Оставь числа строго больше 35 в исходном порядке. Верни только функцию.",
+            "signature": "keep_above(numbers)",
+            "code": "def keep_above(numbers):\n    return [n for n in numbers if n > 35]\n",
+            "tests_passed": 9,
+            "ended_at_eos": true
+          }
+        ]
+      },
+      "original_validation_syntax": {
+        "all": {
+          "prompts": 148,
+          "valid_python": 14,
+          "complete_functions": 9
+        },
+        "magicoder": {
+          "prompts": 70,
+          "valid_python": 2,
+          "complete_functions": 2
+        },
+        "mbpp": {
+          "prompts": 78,
+          "valid_python": 12,
+          "complete_functions": 7
+        }
+      },
+      "original_validation_loss": 2.5221523684904996,
+      "training_log": [
+        {
+          "step": 0,
+          "valid_loss": 7.711934462390499,
+          "elapsed": 0.3279999999795109,
+          "tokens_seen": 0,
+          "valid_passes": 0,
+          "valid_total": 54
+        },
+        {
+          "step": 643,
+          "train_loss": 0.24676411720054983,
+          "valid_loss": 0.4578101063031713,
+          "elapsed": 82.13999999995576,
+          "checks_without_improvement": 1,
+          "tokens_seen": 1124647,
+          "valid_passes": 0,
+          "valid_total": 54
+        },
+        {
+          "step": 1285,
+          "train_loss": 1.0911341288003578,
+          "valid_loss": 0.26035356136023835,
+          "elapsed": 162.18699999997625,
+          "checks_without_improvement": 0,
+          "tokens_seen": 2248521,
+          "valid_passes": 29,
+          "valid_total": 54
+        },
+        {
+          "step": 1927,
+          "train_loss": 1.0627904927955483,
+          "valid_loss": 0.1542516538717676,
+          "elapsed": 238.35899999999674,
+          "checks_without_improvement": 1,
+          "tokens_seen": 3371847,
+          "valid_passes": 28,
+          "valid_total": 54
+        },
+        {
+          "step": 2000,
+          "train_loss": 1.9568105370107323,
+          "valid_loss": 0.15947692542063258,
+          "elapsed": 249.71899999998277,
+          "checks_without_improvement": 0,
+          "tokens_seen": 3498740,
+          "valid_passes": 31,
+          "valid_total": 54
+        }
+      ]
+    },
+    "wide": {
+      "parameters": 12417024,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 384,
+        "layers": 6,
+        "heads": 6
+      },
+      "training_elapsed_seconds": 268.4679999999935,
+      "training_probe": {
+        "tokens_per_second": 45352.4,
+        "peak_mib": 580.0,
+        "batch_size": 2,
+        "accumulation": 8
+      },
+      "last_validation": {
+        "step": 2000,
+        "train_loss": 1.7566199100378788,
+        "valid_loss": 0.1500950630784356,
+        "elapsed": 268.76500000001397,
+        "checks_without_improvement": 2,
+        "tokens_seen": 3498740,
+        "valid_passes": 25,
+        "valid_total": 54
+      },
+      "test": {
+        "groups": {
+          "all": {
+            "tasks": 132,
+            "valid_python": 111,
+            "passed": 30
+          },
+          "held_out_constant": {
+            "tasks": 44,
+            "valid_python": 41,
+            "passed": 23
+          },
+          "larger_constant": {
+            "tasks": 44,
+            "valid_python": 43,
+            "passed": 0
+          },
+          "new_wording": {
+            "tasks": 20,
+            "valid_python": 14,
+            "passed": 7
+          },
+          "unseen_family": {
+            "tasks": 24,
+            "valid_python": 13,
+            "passed": 0
+          }
+        },
+        "examples": [
+          {
+            "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+            "signature": "is_multiple(n)",
+            "code": "def is_multiple(n):\n    return n % 35 == 0\n",
+            "tests_passed": 149,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+            "signature": "add_constant(n)",
+            "code": "def add_constant(n):\n    return n + 34\n",
+            "tests_passed": 145,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+            "signature": "add_constant(n)",
+            "code": "def add_constant(n):\n    return n + 39\n",
+            "tests_passed": 165,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 33\n",
+            "tests_passed": 141,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 38\n",
+            "tests_passed": 161,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Найди остаток от деления числа на 37. Верни только функцию.",
+            "signature": "integer_remainder(n)",
+            "code": "def integer_remainder(n):\n    return n % 37\n",
+            "tests_passed": 157,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Выполни целочисленное деление на 36. Верни только функцию.",
+            "signature": "integer_quotient(n)",
+            "code": "def integer_quotient(n):\n    return n // 36\n",
+            "tests_passed": 153,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Оставь числа строго больше 35 в исходном порядке. Верни только функцию.",
+            "signature": "keep_above(numbers)",
+            "code": "def keep_above(numbers):\n    return [n for n in numbers if n > 35]\n",
+            "tests_passed": 9,
+            "ended_at_eos": true
+          }
+        ]
+      },
+      "original_validation_syntax": {
+        "all": {
+          "prompts": 148,
+          "valid_python": 31,
+          "complete_functions": 30
+        },
+        "magicoder": {
+          "prompts": 70,
+          "valid_python": 2,
+          "complete_functions": 2
+        },
+        "mbpp": {
+          "prompts": 78,
+          "valid_python": 29,
+          "complete_functions": 28
+        }
+      },
+      "original_validation_loss": 2.3733811466396904,
+      "training_log": [
+        {
+          "step": 0,
+          "valid_loss": 7.676342576019205,
+          "elapsed": 0.6089999999967404,
+          "tokens_seen": 0,
+          "valid_passes": 0,
+          "valid_total": 54
+        },
+        {
+          "step": 643,
+          "train_loss": 0.1294092293040524,
+          "valid_loss": 0.34070611835490017,
+          "elapsed": 84.32800000003772,
+          "checks_without_improvement": 0,
+          "tokens_seen": 1124647,
+          "valid_passes": 12,
+          "valid_total": 54
+        },
+        {
+          "step": 1285,
+          "train_loss": 1.0166736281061748,
+          "valid_loss": 0.192299793994009,
+          "elapsed": 168.5470000000205,
+          "checks_without_improvement": 0,
+          "tokens_seen": 2248521,
+          "valid_passes": 27,
+          "valid_total": 54
+        },
+        {
+          "step": 1927,
+          "train_loss": 0.9145308200668238,
+          "valid_loss": 0.2200771856179456,
+          "elapsed": 256.9679999999935,
+          "checks_without_improvement": 1,
+          "tokens_seen": 3371847,
+          "valid_passes": 21,
+          "valid_total": 54
+        },
+        {
+          "step": 2000,
+          "train_loss": 1.7566199100378788,
+          "valid_loss": 0.1500950630784356,
+          "elapsed": 268.76500000001397,
+          "checks_without_improvement": 2,
+          "tokens_seen": 3498740,
+          "valid_passes": 25,
+          "valid_total": 54
+        }
+      ]
+    },
+    "large": {
+      "parameters": 21274624,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 512,
+        "layers": 6,
+        "heads": 8
+      },
+      "training_elapsed_seconds": 291.85899999999674,
+      "training_probe": {
+        "tokens_per_second": 30238.0,
+        "peak_mib": 790.0,
+        "batch_size": 2,
+        "accumulation": 8
+      },
+      "last_validation": {
+        "step": 2000,
+        "train_loss": 1.6809897066366792,
+        "valid_loss": 0.11595693624244546,
+        "elapsed": 292.7029999999795,
+        "checks_without_improvement": 0,
+        "tokens_seen": 3498740,
+        "valid_passes": 30,
+        "valid_total": 54
+      },
+      "test": {
+        "groups": {
+          "all": {
+            "tasks": 132,
+            "valid_python": 114,
+            "passed": 29
+          },
+          "held_out_constant": {
+            "tasks": 44,
+            "valid_python": 39,
+            "passed": 26
+          },
+          "larger_constant": {
+            "tasks": 44,
+            "valid_python": 42,
+            "passed": 0
+          },
+          "new_wording": {
+            "tasks": 20,
+            "valid_python": 17,
+            "passed": 3
+          },
+          "unseen_family": {
+            "tasks": 24,
+            "valid_python": 16,
+            "passed": 0
+          }
+        },
+        "examples": [
+          {
+            "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+            "signature": "is_multiple(n)",
+            "code": "def is_multiple(n):\n    return n % 35 % 35 == 0\n",
+            "tests_passed": 149,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+            "signature": "add_constant(n)",
+            "code": "def add_constant(n):\n    return n + 34\n",
+            "tests_passed": 145,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+            "signature": "add_constant(n)",
+            "code": "def add_constant(n):\n    return n + 39\n",
+            "tests_passed": 165,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 33\n",
+            "tests_passed": 141,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+            "signature": "multiply_constant(n)",
+            "code": "def multiply_constant(n):\n    return n * 38\n",
+            "tests_passed": 161,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Выполни целочисленное деление на 36. Верни только функцию.",
+            "signature": "integer_quotient(n)",
+            "code": "def integer_quotient(n):\n    return n // 36\n",
+            "tests_passed": 153,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Дано описание одной функции. Раздели входное число на 41 нацело с округлением вниз. Напиши её. Верни только функцию.",
+            "signature": "integer_quotient(n)",
+            "code": "def integer_quotient(n):\n    return n // 41\n",
+            "tests_passed": 173,
+            "ended_at_eos": true
+          },
+          {
+            "prompt": "Что должна делать функция на Python? Оставь числа строго больше 35 в исходном порядке. Верни только функцию.",
+            "signature": "keep_above(numbers)",
+            "code": "def keep_above(numbers):\n    return [n for n in numbers if n > 35]\n",
+            "tests_passed": 9,
+            "ended_at_eos": true
+          }
+        ]
+      },
+      "original_validation_syntax": {
+        "all": {
+          "prompts": 148,
+          "valid_python": 6,
+          "complete_functions": 6
+        },
+        "magicoder": {
+          "prompts": 70,
+          "valid_python": 1,
+          "complete_functions": 1
+        },
+        "mbpp": {
+          "prompts": 78,
+          "valid_python": 5,
+          "complete_functions": 5
+        }
+      },
+      "original_validation_loss": 2.3414752485045742,
+      "training_log": [
+        {
+          "step": 0,
+          "valid_loss": 7.564829535882749,
+          "elapsed": 0.8589999999967404,
+          "tokens_seen": 0,
+          "valid_passes": 0,
+          "valid_total": 54
+        },
+        {
+          "step": 643,
+          "train_loss": 0.09569359250482844,
+          "valid_loss": 0.30443523643473086,
+          "elapsed": 95.84399999998277,
+          "checks_without_improvement": 0,
+          "tokens_seen": 1124647,
+          "valid_passes": 17,
+          "valid_total": 54
+        },
+        {
+          "step": 1285,
+          "train_loss": 0.9828999530838196,
+          "valid_loss": 0.29282282497683626,
+          "elapsed": 188.15599999995902,
+          "checks_without_improvement": 0,
+          "tokens_seen": 2248521,
+          "valid_passes": 19,
+          "valid_total": 54
+        },
+        {
+          "step": 1927,
+          "train_loss": 0.9089093478220813,
+          "valid_loss": 0.2008966615579199,
+          "elapsed": 279.71899999998277,
+          "checks_without_improvement": 0,
+          "tokens_seen": 3371847,
+          "valid_passes": 25,
+          "valid_total": 54
+        },
+        {
+          "step": 2000,
+          "train_loss": 1.6809897066366792,
+          "valid_loss": 0.11595693624244546,
+          "elapsed": 292.7029999999795,
+          "checks_without_improvement": 0,
+          "tokens_seen": 3498740,
+          "valid_passes": 30,
+          "valid_total": 54
+        }
+      ]
+    }
+  },
+  "exported_large_checkpoint_example": {
+    "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+    "signature": "add_constant(n)",
+    "code": "def add_constant(n):\n    return n + 34\n",
+    "tests_passed": 145,
+    "ended_at_eos": true
+  }
+}

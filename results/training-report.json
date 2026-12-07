@@ -1,0 +1,318 @@
+{
+  "device": "NVIDIA GeForce RTX 4060",
+  "parameters": 5918720,
+  "magicoder_only": {
+    "initial": {
+      "step": 0,
+      "valid_loss": 7.721919615145872,
+      "examples_evaluated": 70,
+      "syntax_valid": 0,
+      "syntax_valid_rate": 0.0,
+      "contains_function": 0,
+      "ended_at_eos": 0,
+      "examples": []
+    },
+    "best": {
+      "step": 889,
+      "valid_loss": 2.7509638326350094,
+      "examples_evaluated": 70,
+      "syntax_valid": 0,
+      "syntax_valid_rate": 0.0,
+      "contains_function": 0,
+      "ended_at_eos": 57,
+      "examples": []
+    },
+    "humaneval_ru": {
+      "status": "skipped",
+      "reason": "isolated_runner_not_enabled"
+    },
+    "training_log": [
+      {
+        "step": 0,
+        "valid_loss": 7.721919130198635,
+        "elapsed": 0.4220000000204891
+      },
+      {
+        "step": 75,
+        "train_loss": 4.098736743850401,
+        "valid_loss": 3.95319580229671,
+        "elapsed": 9.23399999999674,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 149,
+        "train_loss": 3.7692529296875,
+        "valid_loss": 3.635397268777157,
+        "elapsed": 17.96799999999348,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 223,
+        "train_loss": 3.0541788490968864,
+        "valid_loss": 3.425192766527002,
+        "elapsed": 26.85899999999674,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 297,
+        "train_loss": 2.9282665466994384,
+        "valid_loss": 3.2611273568435752,
+        "elapsed": 35.625,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 371,
+        "train_loss": 2.813743209074399,
+        "valid_loss": 3.1406982270328987,
+        "elapsed": 44.64000000001397,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 445,
+        "train_loss": 2.725246878650701,
+        "valid_loss": 3.0197375950496586,
+        "elapsed": 53.90600000001723,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 519,
+        "train_loss": 2.713076334937384,
+        "valid_loss": 2.91879728235568,
+        "elapsed": 62.89000000001397,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 593,
+        "train_loss": 2.5336083078414906,
+        "valid_loss": 2.8785650896182498,
+        "elapsed": 71.625,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 667,
+        "train_loss": 1.8258436479364608,
+        "valid_loss": 2.8044656366387337,
+        "elapsed": 80.32800000003772,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 741,
+        "train_loss": 1.908554056830476,
+        "valid_loss": 2.774413213842334,
+        "elapsed": 88.93700000003446,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 815,
+        "train_loss": 1.7847813699616122,
+        "valid_loss": 2.7523321112662944,
+        "elapsed": 97.625,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 889,
+        "train_loss": 1.8462362243357489,
+        "valid_loss": 2.7509631052141525,
+        "elapsed": 106.34299999999348,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 963,
+        "train_loss": 1.777282162132115,
+        "valid_loss": 2.7541739408752326,
+        "elapsed": 115.14000000001397,
+        "checks_without_improvement": 1
+      },
+      {
+        "step": 1037,
+        "train_loss": 1.534711511497476,
+        "valid_loss": 2.800605699099938,
+        "elapsed": 123.73399999999674,
+        "checks_without_improvement": 2
+      },
+      {
+        "step": 1111,
+        "train_loss": 1.6763743784597065,
+        "valid_loss": 2.8103463493171943,
+        "elapsed": 132.31200000003446,
+        "checks_without_improvement": 3
+      }
+    ],
+    "training_examples": 1184
+  },
+  "continued_with_mbpp": {
+    "initial": {
+      "step": 0,
+      "valid_loss": 2.8903652247536944,
+      "examples_evaluated": 148,
+      "syntax_valid": 3,
+      "syntax_valid_rate": 0.02027027027027027,
+      "contains_function": 2,
+      "ended_at_eos": 94,
+      "examples": [
+        {
+          "prompt": "Напишите функцию Python, чтобы считать неравные пары элементов из данного массива.",
+          "signature": "count_Pairs(arr, n)",
+          "code": "def cs(n):\n    # the the the the ind\n    # the the n the ind a a a the a\n    # a a\n    # the the the the the a a the a\n\n    # the a a\n    # the the the a a a\n\n    # a a a the a a\n\n    # = the a\n\n    #    #    # the the a\n    # the a a a a the the a a a a a a\n    # a a a the the a a a a a a a a a a a a a a a a a\n    return a\n",
+          "terminated": true
+        },
+        {
+          "prompt": "Напишите функцию для добавления двух целых. Однако если сумма находится между указанным диапазоном, она возвратит 20.",
+          "signature": "sum_nums(x, y, m, n)",
+          "code": "def calculate_fit(nums):\n    # = - - - - the (nums)\n    return sum - - -1\n    return - - -1\n",
+          "terminated": true
+        }
+      ],
+      "sources": {
+        "magicoder": {
+          "examples_evaluated": 70,
+          "syntax_valid": 0,
+          "contains_function": 0
+        },
+        "mbpp": {
+          "examples_evaluated": 78,
+          "syntax_valid": 3,
+          "contains_function": 2
+        }
+      }
+    },
+    "best": {
+      "step": 498,
+      "valid_loss": 2.37488179539057,
+      "examples_evaluated": 148,
+      "syntax_valid": 8,
+      "syntax_valid_rate": 0.05405405405405406,
+      "contains_function": 8,
+      "ended_at_eos": 107,
+      "examples": [
+        {
+          "prompt": "Вы должны создать функцию, которая будет обрабатывать список имен изображений и производить конкретное преобразование каждого имени. Функция должна проверять, содержит ли имя изображения подстроку \"докер.io/\" и если так, удалить его. Затем измененные имена изображения должны быть добавлены в новый список, который будет возвращен в качестве конечного результата. Напишите функцию `process_images`, которая принимает список имен изображения как ввод и возвращает новый список, содержащий измененные имена изображения. Функция должна следовать этим спецификациям: - Список имен изображения представлен в качестве списка строк Python. - Функция должна быть включена в список строк. - Функция должна быть включена через каждое имя изображения в список ввода и осуществить следующее преобразование: - если имя изображения содержит подстроку 'doker.io/', то его следует удалить. - Измененные имена изображения должны быть добавлены в новый список. - Функция должна вернуть новый список, содержащий измененные имена. Ваша задача будет выполнять функцию `process_images`Z согласно указанным требованиям.",
+          "signature": null,
+          "code": "def process_data_by_list(data_by_list):\n    return [0]\n",
+          "terminated": true
+        },
+        {
+          "prompt": "Напишите функцию для проверки действительности строк скобок.",
+          "signature": "is_valid_parenthese(str1)",
+          "code": "def check_val(str1):\n    check = list\n    return list\n",
+          "terminated": true
+        },
+        {
+          "prompt": "Напишите функцию питон, чтобы распечатать положительные числа в списке.",
+          "signature": "pos_nos(list1)",
+          "code": "def sum_even_even_list(list1):\n    result = list(list1)\n    return list\n",
+          "terminated": true
+        },
+        {
+          "prompt": "Напишите функцию, чтобы найти номер Nth Jacobstal-lucas.",
+          "signature": null,
+          "code": "def find_d(d):\n    return 0\n",
+          "terminated": true
+        },
+        {
+          "prompt": "Напишите функцию, чтобы сложить список тюплей в строки.",
+          "signature": null,
+          "code": "def count_tuple_tuple(str):\n    t = ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+          "terminated": false
+        }
+      ],
+      "sources": {
+        "magicoder": {
+          "examples_evaluated": 70,
+          "syntax_valid": 1,
+          "contains_function": 1
+        },
+        "mbpp": {
+          "examples_evaluated": 78,
+          "syntax_valid": 7,
+          "contains_function": 7
+        }
+      }
+    },
+    "humaneval_ru": {
+      "status": "skipped",
+      "reason": "isolated_runner_not_enabled"
+    },
+    "training_log": [
+      {
+        "step": 0,
+        "valid_loss": 2.890365499648135,
+        "elapsed": 0.32800000003771856
+      },
+      {
+        "step": 125,
+        "train_loss": 2.2130819371970762,
+        "valid_loss": 2.4829617676812106,
+        "elapsed": 14.812000000034459,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 249,
+        "train_loss": 1.920276793089207,
+        "valid_loss": 2.4242575101161155,
+        "elapsed": 29.20300000003772,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 374,
+        "train_loss": 1.383736481372598,
+        "valid_loss": 2.3901103976073186,
+        "elapsed": 43.95300000003772,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 498,
+        "train_loss": 1.56129282825398,
+        "valid_loss": 2.3748826200738917,
+        "elapsed": 58.28100000001723,
+        "checks_without_improvement": 0
+      },
+      {
+        "step": 622,
+        "train_loss": 1.3833891450488909,
+        "valid_loss": 2.3908374934025334,
+        "elapsed": 72.70300000003772,
+        "checks_without_improvement": 1
+      },
+      {
+        "step": 747,
+        "train_loss": 1.0965144516397338,
+        "valid_loss": 2.406417685608726,
+        "elapsed": 87.48399999999674,
+        "checks_without_improvement": 2
+      },
+      {
+        "step": 871,
+        "train_loss": 1.1049505354554032,
+        "valid_loss": 2.4587267989092187,
+        "elapsed": 101.875,
+        "checks_without_improvement": 3
+      }
+    ],
+    "training_examples": 1990,
+    "custom_prompt_checks": [
+      {
+        "prompt": "Напиши функцию, которая проверяет чётность целого числа.",
+        "signature": "is_even(n)",
+        "code": "def isalcifibalcialcialcialcialctalcial al\n    for in range(1, + range(1, 1, 1, 1, 1):\n    for in in range(1, 1):\n        if == 0:\n            return False\n    return False\n",
+        "ended_at_eos": true,
+        "syntax_function": false
+      },
+      {
+        "prompt": "Напиши функцию, которая возвращает сумму элементов списка целых чисел.",
+        "signature": "sum_list(numbers)",
+        "code": "def sum_even_numbers(sum_numbers):\n    sum = sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_sum_",
+        "ended_at_eos": false,
+        "syntax_function": true
+      },
+      {
+        "prompt": "Разверни строку задом наперёд.",
+        "signature": "reverse_string(s)",
+        "code": "def s(s,s,s,s):\n    s s s s s s s ssss\n    s ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+        "ended_at_eos": false,
+        "syntax_function": false
+      }
+    ]
+  },
+  "assessment": "Syntax was checked without executing generated code. Functional accuracy was not measured."
+}

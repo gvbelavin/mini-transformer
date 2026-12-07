@@ -1,0 +1,42 @@
+{
+  "source": "https://huggingface.co/datasets/SonexaAI/Medium-Life-Dataset-ru-eng",
+  "author": "SonexaAI",
+  "source_revision": "cf5d4ff9447454210524fcc452afeba5b2a9aa8e",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "benchmark": "https://huggingface.co/datasets/NLPCoreTeam/humaneval_ru",
+  "benchmark_license": "MIT",
+  "benchmark_revision": "c962ba63cfd40a8ae7eeedd77964cb15cc017137",
+  "benchmark_sha256": "92e6fb10ed8e917be08bc050244283f4cacc091a8228beb3bbb1105376ed5a3e",
+  "train_source_sha256": "90106f08f2f1e23eb14c2421fe93c0fb36750b1595f0b9d125bd24e4ef1e4fb6",
+  "test_source_sha256": "4f65080ea40462f7e8f95aafdfc0a3dcb5c8801208446d055f6aed18872faaed",
+  "changes": "Filtered first Russian Python exchanges, extracted code, split and deduplicated.",
+  "counts": {
+    "train": {
+      "read": 140000,
+      "category": 132932,
+      "duplicate": 6397,
+      "not_one_function": 662,
+      "unique": 9,
+      "accepted": 9
+    },
+    "valid": {
+      "read": 10000,
+      "category": 9548,
+      "duplicate": 411,
+      "not_one_function": 41,
+      "unique": 0,
+      "accepted": 0
+    }
+  },
+  "ready_for_training": false,
+  "min_train": 1000,
+  "supplementary_screen": {
+    "source": "https://huggingface.co/datasets/ru-dataset/ru-dataset-small",
+    "source_revision": "a8692d5aafd593255185640c9a94b70f3b00a4db",
+    "declared_license": "Apache-2.0",
+    "rows": 2653,
+    "unique_short_python_functions": 16,
+    "method": "First user/assistant exchange, with thinking block stripped. Same syntax, length and deduplication filters, before benchmark and context checks.",
+    "included": false
+  }
+}

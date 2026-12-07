@@ -1,0 +1,29 @@
+{
+  "overfit_and_resume": {
+    "initial_loss": 5.86632371985394,
+    "final_loss": 0.017620981603428936,
+    "exact": 16,
+    "total": 16,
+    "steps": 150,
+    "examples": [
+      {
+        "prompt": "\u0423\u0434\u0432\u043e\u0439 \u0447\u0438\u0441\u043b\u043e.",
+        "code": "def solve(x):\n    return x * 2\n"
+      },
+      {
+        "prompt": "\u0412\u043e\u0437\u0432\u0435\u0434\u0438 \u0432 \u043a\u0443\u0431 \u0447\u0438\u0441\u043b\u043e.",
+        "code": "def solve(x):\n    return x ** 3\n"
+      },
+      {
+        "prompt": "\u041f\u0440\u043e\u0432\u0435\u0440\u044c \u043d\u0435\u0447\u0451\u0442\u043d\u043e\u0441\u0442\u044c \u0447\u0438\u0441\u043b\u043e.",
+        "code": "def solve(x):\n    return x % 2 != 0\n"
+      }
+    ]
+  },
+  "production_shape_cuda_probe": {
+    "tokens_per_second": 64902.9,
+    "peak_mib": 356.0,
+    "batch_size": 2,
+    "accumulation": 8
+  }
+}

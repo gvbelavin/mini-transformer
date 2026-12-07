@@ -1,0 +1,302 @@
+{
+  "benchmark_sha256": "9b72c59d3482a9856b8e8d189951d2499473bd3185205ad14c2b67bfdfd414c2",
+  "protocol": "One greedy generation per prompt and signature. All tests must pass in the bounded Python interpreter. Unsupported programs count as failures.",
+  "max_new_tokens": 128,
+  "runs": [
+    {
+      "checkpoint": "initial.pt",
+      "sha256": "99920cb8ddd0a54e36beeb08fcb99c68fd048dd98141f3cbc48b7f7d28987994",
+      "step": 0,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 512,
+        "layers": 6,
+        "heads": 8
+      },
+      "groups": {
+        "all": {
+          "tasks": 112,
+          "valid_python": 97,
+          "passed": 68,
+          "pass_at_1": 0.6071428571428571
+        },
+        "held_out_constant": {
+          "tasks": 44,
+          "valid_python": 43,
+          "passed": 37,
+          "pass_at_1": 0.8409090909090909
+        },
+        "larger_constant": {
+          "tasks": 44,
+          "valid_python": 39,
+          "passed": 31,
+          "pass_at_1": 0.7045454545454546
+        },
+        "unseen_family": {
+          "tasks": 24,
+          "valid_python": 15,
+          "passed": 0,
+          "pass_at_1": 0.0
+        }
+      },
+      "examples": [
+        {
+          "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 35 == 0\n",
+          "tests_passed": 149,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Верни True, если целое число кратно 40. Напиши её. Верни только функцию.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 40 == 0\n",
+          "tests_passed": 169,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Верни True, если целое число кратно 83.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 83 == 0\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 34\n",
+          "tests_passed": 145,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 39\n",
+          "tests_passed": 165,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Увеличь входное число на 83.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 83\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 33\n",
+          "tests_passed": 141,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 38\n",
+          "tests_passed": 161,
+          "ended_at_eos": true
+        }
+      ]
+    },
+    {
+      "checkpoint": "best.pt",
+      "sha256": "99920cb8ddd0a54e36beeb08fcb99c68fd048dd98141f3cbc48b7f7d28987994",
+      "step": 0,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 512,
+        "layers": 6,
+        "heads": 8
+      },
+      "groups": {
+        "all": {
+          "tasks": 112,
+          "valid_python": 97,
+          "passed": 68,
+          "pass_at_1": 0.6071428571428571
+        },
+        "held_out_constant": {
+          "tasks": 44,
+          "valid_python": 43,
+          "passed": 37,
+          "pass_at_1": 0.8409090909090909
+        },
+        "larger_constant": {
+          "tasks": 44,
+          "valid_python": 39,
+          "passed": 31,
+          "pass_at_1": 0.7045454545454546
+        },
+        "unseen_family": {
+          "tasks": 24,
+          "valid_python": 15,
+          "passed": 0,
+          "pass_at_1": 0.0
+        }
+      },
+      "examples": [
+        {
+          "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 35 == 0\n",
+          "tests_passed": 149,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Верни True, если целое число кратно 40. Напиши её. Верни только функцию.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 40 == 0\n",
+          "tests_passed": 169,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Верни True, если целое число кратно 83.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 83 == 0\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 34\n",
+          "tests_passed": 145,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 39\n",
+          "tests_passed": 165,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Увеличь входное число на 83.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 83\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 33\n",
+          "tests_passed": 141,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 38\n",
+          "tests_passed": 161,
+          "ended_at_eos": true
+        }
+      ]
+    },
+    {
+      "checkpoint": "latest.pt",
+      "sha256": "636d815de29caca15e37796ee2588bfe85ea46f3e93f43085ce2ef2c7b45f3e3",
+      "step": 600,
+      "config": {
+        "vocab": 2048,
+        "context": 512,
+        "width": 512,
+        "layers": 6,
+        "heads": 8
+      },
+      "groups": {
+        "all": {
+          "tasks": 112,
+          "valid_python": 103,
+          "passed": 65,
+          "pass_at_1": 0.5803571428571429
+        },
+        "held_out_constant": {
+          "tasks": 44,
+          "valid_python": 43,
+          "passed": 31,
+          "pass_at_1": 0.7045454545454546
+        },
+        "larger_constant": {
+          "tasks": 44,
+          "valid_python": 41,
+          "passed": 34,
+          "pass_at_1": 0.7727272727272727
+        },
+        "unseen_family": {
+          "tasks": 24,
+          "valid_python": 19,
+          "passed": 0,
+          "pass_at_1": 0.0
+        }
+      },
+      "examples": [
+        {
+          "prompt": "Что должна делать функция на Python? Проверь, делится ли число на 35 без остатка. Верни только функцию.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 35 == 0\n",
+          "tests_passed": 149,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Верни True, если целое число кратно 83.",
+          "signature": "is_multiple(n)",
+          "code": "def is_multiple(n):\n    return n % 83 == 0\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Прибавь к числу 34. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 34\n",
+          "tests_passed": 145,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Увеличь входное число на 39. Напиши её. Верни только функцию.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 39\n",
+          "tests_passed": 165,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реализуй на Python следующее поведение. Увеличь входное число на 83.",
+          "signature": "add_constant(n)",
+          "code": "def add_constant(n):\n    return n + 83\n",
+          "tests_passed": 339,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Что должна делать функция на Python? Умножь входное число на 33. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 33\n",
+          "tests_passed": 141,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Дано описание одной функции. Верни произведение числа и 38. Напиши её. Верни только функцию.",
+          "signature": "multiply_constant(n)",
+          "code": "def multiply_constant(n):\n    return n * 38\n",
+          "tests_passed": 161,
+          "ended_at_eos": true
+        },
+        {
+          "prompt": "Реши короткую задачу на Python: Умножь входное число на 61.",
+          "signature": null,
+          "code": "def multiply_constant(n):\n    return n * 61\n",
+          "tests_passed": 251,
+          "ended_at_eos": true
+        }
+      ]
+    }
+  ],
+  "project_success": {
+    "minimum_gain": 5,
+    "actual_gain": 0,
+    "minimum_unseen_solved": 1,
+    "unseen_solved": 0,
+    "achieved": false
+  }
+}
